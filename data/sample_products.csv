@@ -1,0 +1,17 @@
+domain,name,category,starting_price,billing_model,entry_offer,payment_provider,deployment
+pushary.com,Pushary,AI & Dev Tools,$9.99/mo,Recurring,3-day trial,Stripe,Serverless
+gate.odilelabs.com,Odile Gate,API & AI,$10/mo,Recurring,Free tier,Stripe,Serverless
+mcpfabric.com,MCP Fabric,Developer Tools,$10/mo,Recurring,14-day trial,Stripe,Serverless
+attachdock.com,AttachDock,SaaS Utility,$15.84/mo,Recurring,Free tier,Stripe,Serverless
+clientsask.com,Clientsask,AI & Marketing,$18/mo,Recurring,Paid only,Stripe,Serverless
+inventcheck.com,InventCheck,AI Search,$20/mo,Recurring,Free tier,Stripe,Serverless
+sleksites.com,Slek Sites,Web Builder,$29/mo,Recurring,Paid only,Stripe,Serverless
+barbershift.com,BarberShift,Vertical SaaS,$49/mo,Recurring,Paid only,Stripe,Serverless
+krewbots.com,KrewBots,AI Assistants,$10/mo,Recurring,Free tier,Paddle,Serverless
+getsprintflow.co,SprintFlow,Team Analytics,$12/mo,Recurring,Free trial,Paddle,Serverless
+muteware.com,Muteware,Privacy & Dev,$24.65 once,One-time,Free tier,Paddle,Desktop/Local
+bulkdocsigner.com,BulkDocSigner,PDF Workflow,$49 once,One-time,Free tier,Paddle,Desktop/Local
+secondslice.app,Second Slice,Design Tool,€19/mo,Recurring,Free tier,Polar,Desktop/Local
+phonemirror.app,Phone Mirror,Dev Utility,€14 once,One-time,Free tier,Polar,Desktop/Local
+foldingmirror.app,Folding Mirror,Markdown Editor,$12 once,One-time,Paid only,Creem,Serverless
+tubesmarts.com,TubeSmarts,AI Summaries,$20/mo,Recurring,14-day trial,Creem,Serverless
