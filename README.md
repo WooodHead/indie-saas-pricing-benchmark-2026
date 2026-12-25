@@ -82,6 +82,14 @@ python3 scripts/compare_pricing.py --category ai --price 19
 python3 scripts/compare_pricing.py --category sales --price 49 --free-tier
 ```
 
+## Companion Open Benchmarks (MIT)
+
+- [`free-llm-api-and-vps-2026-benchmark`](https://github.com/WooodHead/free-llm-api-and-vps-2026-benchmark) — Free LLM API tiers & monthly VPS deployment scenarios
+- [`saas-payment-stack-benchmark-2026`](https://github.com/WooodHead/saas-payment-stack-benchmark-2026) — Payment processor adoption & Stripe vs MoR fee calculator
+- [`saas-growth-channels-2026-benchmark`](https://github.com/WooodHead/saas-growth-channels-2026-benchmark) — 9 distribution channels across 31,294 software products
+- [`saas-free-tier-and-trial-benchmark-2026`](https://github.com/WooodHead/saas-free-tier-and-trial-benchmark-2026) — 24-category free-tier, free-trial & quote-only benchmarks
+- [`chrome-extension-monetization-2026-benchmark`](https://github.com/WooodHead/chrome-extension-monetization-2026-benchmark) — 18-category Chrome extension IAP & 10k+ user rates (350,377 extensions)
+
 ## Methodology & Notes
 
 - Data reflects public pricing pages and checkout signals collected as of 2026-12-21 for research reference only.
