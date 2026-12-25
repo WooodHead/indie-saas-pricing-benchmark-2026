@@ -41,6 +41,19 @@ Full machine-readable data: [`data/categories.csv`](data/categories.csv)
 - Growth channels ([`data/growth_channels.csv`](data/growth_channels.csv), 26,731 active sites): Content SEO (58.0%), Programmatic SEO (41.6%), Product-Led Self-Serve (17.8%), Open Source & Dev Community (16.9%), Affiliate & Creator (13.5%), App Store Ecosystem (13.5%), Paid Ads (11.8%).
 - Sample indie products ([`data/sample_products.csv`](data/sample_products.csv)): 16 clean software, AI, and developer tools with verified public pricing across Stripe, Paddle, Polar, and Creem.
 
+## Deployment Complexity Breakdown (31,616 Commercial Products)
+
+Full machine-readable data: [`data/difficulty_and_pricing.csv`](data/difficulty_and_pricing.csv)
+
+| Deployment Tier | Products | Share |
+| :--- | ---: | ---: |
+| Static Web Frontend (no backend) | 993 | 3.14% |
+| Browser / Platform Plugin | 1,665 | 5.27% |
+| Serverless SaaS | 18,104 | 57.26% |
+| Dedicated VPS Backend | 9,945 | 31.46% |
+| Desktop / Mobile Client | 545 | 1.72% |
+| Multi-Node Cluster / Heavy Infra | 364 | 1.15% |
+
 ## Quickstart CLI
 
 Requires Python 3.9+ with standard library only:

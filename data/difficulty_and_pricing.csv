@@ -1,0 +1,7 @@
+difficulty_level,label,products,share_pct
+static-frontend,Static Web Frontend (no backend),993,3.14
+platform-plugin,Browser / Platform Plugin,1665,5.27
+serverless-saas,Serverless SaaS,18104,57.26
+vps-backend,Dedicated VPS Backend,9945,31.46
+native-client,Desktop / Mobile Client,545,1.72
+cluster-infra,Multi-Node Cluster / Heavy Infra,364,1.15
