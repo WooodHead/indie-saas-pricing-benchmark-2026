@@ -6,7 +6,7 @@ Includes a zero-dependency Python CLI to check where your starting price lands a
 
 - Interactive benchmark & CSV download: **https://audit.windtask.com/pricing-data**
 - Free 10-point landing page teardown: **https://audit.windtask.com/**
-- Related benchmark (free AI APIs & low-cost VPS): **https://github.com/WooodHead/free-llm-api-and-vps-2026-benchmark**
+- Related benchmarks: [free AI APIs & low-cost VPS](https://github.com/WooodHead/free-llm-api-and-vps-2026-benchmark) · [Stripe vs MoR payment stack & fees](https://github.com/WooodHead/saas-payment-stack-benchmark-2026)
 
 ## Headline Snapshot (2026-12-21)
 
@@ -53,6 +53,25 @@ Full machine-readable data: [`data/difficulty_and_pricing.csv`](data/difficulty_
 | Dedicated VPS Backend | 9,945 | 31.46% |
 | Desktop / Mobile Client | 545 | 1.72% |
 | Multi-Node Cluster / Heavy Infra | 364 | 1.15% |
+
+## Functional Need-Tag Groups (22,489 Classified Software Products, 2026-12-25)
+
+Full machine-readable data: [`data/need_tag_groups.csv`](data/need_tag_groups.csv) (products may match multiple groups; 72% classification coverage across 31,293 software products).
+
+| Functional Group | Products | Share of Classified |
+| :--- | ---: | ---: |
+| Billing, Invoicing & E-commerce Ops | 5,953 | 26.5% |
+| Education & Vertical Workflows | 4,502 | 20.0% |
+| Collaboration, Scheduling & Support | 4,411 | 19.6% |
+| Monitoring, Hosting & Security | 4,041 | 18.0% |
+| Developer Tools, APIs & Scraping | 3,568 | 15.9% |
+| Social, Lead Gen & Email Marketing | 3,147 | 14.0% |
+| AI Writing, Assistants & Agents | 3,074 | 13.7% |
+| SEO, Analytics & Content Growth | 2,671 | 11.9% |
+| Documents, PDF & Data Conversion | 1,943 | 8.6% |
+| Ecosystem Plugins & Extensions | 1,883 | 8.4% |
+| Image, Video Editing & Design | 1,466 | 6.5% |
+| AI Audio, Video & Image Generation | 1,178 | 5.2% |
 
 ## Quickstart CLI
 

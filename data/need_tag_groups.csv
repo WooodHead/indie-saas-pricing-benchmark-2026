@@ -1,0 +1,13 @@
+group_slug,group_name,product_count,share_of_classified_pct,snapshot_date
+commerce-finance,"Billing, Invoicing & E-commerce Ops",5953,26.5,2026-12-25
+edu-vertical,"Education & Vertical Workflows",4502,20.0,2026-12-25
+productivity-ops,"Collaboration, Scheduling & Support",4411,19.6,2026-12-25
+infra-security,"Monitoring, Hosting & Security",4041,18.0,2026-12-25
+dev-data-api,"Developer Tools, APIs & Scraping",3568,15.9,2026-12-25
+sales-marketing,"Social, Lead Gen & Email Marketing",3147,14.0,2026-12-25
+ai-text-agent,"AI Writing, Assistants & Agents",3074,13.7,2026-12-25
+seo-growth,"SEO, Analytics & Content Growth",2671,11.9,2026-12-25
+docs-data,"Documents, PDF & Data Conversion",1943,8.6,2026-12-25
+plugins-ecosystem,"Ecosystem Plugins & Extensions",1883,8.4,2026-12-25
+media-design,"Image, Video Editing & Design",1466,6.5,2026-12-25
+ai-media,"AI Audio, Video & Image Generation",1178,5.2,2026-12-25
