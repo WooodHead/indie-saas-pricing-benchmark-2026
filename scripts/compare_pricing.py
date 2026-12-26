@@ -103,6 +103,7 @@ def main() -> int:
             print(f"  - {s['name']} ({s['domain']}): {s['starting_price']} · {s['entry_offer']} · {s['payment_provider']}")
 
     print("\nInteractive table & free CSV download: https://audit.windtask.com/pricing-data")
+    print("Free tier vs trial & $20 custom pack:  https://audit.windtask.com/free-vs-trial")
     print("Free 10-point landing page teardown:   https://audit.windtask.com/")
     return 0
 
