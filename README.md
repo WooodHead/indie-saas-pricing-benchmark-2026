@@ -4,8 +4,10 @@ Open snapshot of starting prices, payment providers, and observed growth channel
 
 Includes a zero-dependency Python CLI to check where your starting price lands against overall market percentiles and category medians.
 
-- Interactive benchmark & CSV download: **https://audit.windtask.com/pricing-data**
-- Free 10-point landing page teardown: **https://audit.windtask.com/**
+- **Interactive Stripe vs MoR fee calculator (2026):** https://audit.windtask.com/payment-fees
+- **Top 50 SaaS launch directories filter:** https://audit.windtask.com/directories
+- **Interactive pricing benchmark, CSV & $20 custom niche pack:** https://audit.windtask.com/pricing-data
+- **Free 10-point landing page teardown:** https://audit.windtask.com/
 - Related benchmarks: [free AI APIs & low-cost VPS](https://github.com/WooodHead/free-llm-api-and-vps-2026-benchmark) · [Stripe vs MoR payment stack & fees](https://github.com/WooodHead/saas-payment-stack-benchmark-2026)
 
 ## Headline Snapshot (2026-12-21)
