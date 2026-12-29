@@ -113,3 +113,10 @@ python3 scripts/compare_pricing.py --category sales --price 49 --free-tier
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Live Data APIs & Remote MCP
+
+- **Remote MCP (free, no key)**: `https://mcp.windtask.com/mcp` — live SEO, SPF/DMARC, Shopify CRO, and SaaS benchmark lookups ([docs](https://mcp.windtask.com/))
+- **Bulk Pay-Per-Event APIs (Apify Store)**:
+  - [SaaS Pricing & Traffic Database (31k+ Tools, $4/1K)](https://apify.com/windseed/saas-pricing-traffic-intelligence)
+  - [Digital Products Marketplace Intel ($2/1K)](https://apify.com/windseed/digital-products-marketplace-intel)
