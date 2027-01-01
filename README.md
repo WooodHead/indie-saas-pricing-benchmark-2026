@@ -116,7 +116,15 @@ MIT — see [LICENSE](LICENSE).
 
 ## Live Data APIs & Remote MCP
 
+- **MarketScope Remote MCP (10 free calls/day, no key)**: `claude mcp add --transport http marketscope https://marketscope.windseed.app/mcp` — query 31.6k commercial SaaS pricing pages, 259k digital products & app stores ([docs & $19 credit pack / $19/mo](https://marketscope.windseed.app/#pricing))
 - **Remote MCP (free, no key)**: `https://mcp.windtask.com/mcp` — live SEO, SPF/DMARC, Shopify CRO, and SaaS benchmark lookups ([docs](https://mcp.windtask.com/))
 - **Bulk Pay-Per-Event APIs (Apify Store)**:
   - [SaaS Pricing & Traffic Database (31k+ Tools, $4/1K)](https://apify.com/windseed/saas-pricing-traffic-intelligence)
   - [Digital Products Marketplace Intel ($2/1K)](https://apify.com/windseed/digital-products-marketplace-intel)
+- **Instant Datasets & Audit Packs (Dodo Payments)**: [500 Paid Micro-SaaS Database ($9)](https://windseed.app/niche-database?from=indie-pricing-benchmark) · [165-Check SEO & Email Audit Pack ($29)](https://audit.windtask.com/email-deliverability)
+
+> **Partner Disclosure:** Links below use tracked referral redirects on `windseed.app/go/`. We may earn a commission if you upgrade, at no extra cost to you.
+
+- [Firecrawl — 10% off paid plans](https://windseed.app/go/firecrawl?from=indie-pricing-benchmark&surface=github&placement=readme) — extract competitor pricing pages and feature matrices into structured data.
+- [Cal.com — 20% off first year](https://windseed.app/go/cal?from=indie-pricing-benchmark&surface=github&placement=readme) — schedule enterprise pricing demos and annual plan calls.
+- [Papermark — 20% off 3 months](https://windseed.app/go/papermark?from=indie-pricing-benchmark&surface=github&placement=readme) — share sales decks and custom enterprise proposals with view analytics.
